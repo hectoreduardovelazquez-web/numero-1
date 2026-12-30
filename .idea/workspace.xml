@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c519677e-4548-41ba-a0fe-1064e40ef3c2" name="Changes" comment="cambios usuario login">
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="INCOMING_COMMITS_CHECK_STRATEGY" value="FETCH" />
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="usuario_login" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;hectoreduardovelazquez-web&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/hectoreduardovelazquez-web/numero-1.git&quot;,
+    &quot;accountId&quot;: &quot;03ce28a5-f4c8-4f37-8063-6f9d130f8cf6&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000000000000017" />
+      <entry key="MS500" value="1.0018920620142142" />
+      <entry key="S2" value="1.357579716104414" />
+      <entry key="S5" value="2.2318040922450857" />
+      <entry key="S10" value="2.9088489349164357" />
+      <entry key="S30" value="3.5780464015528595" />
+      <entry key="S60" value="3.971504570542641" />
+      <entry key="M2" value="5.84650118352643" />
+      <entry key="M5" value="11.885957705438532" />
+      <entry key="M10" value="16.9674516067494" />
+      <entry key="M15" value="19.646113841018785" />
+      <entry key="M30" value="23.963478384653015" />
+      <entry key="H1" value="29.03391131056073" />
+      <entry key="H2" value="34.480958410989764" />
+      <entry key="H4" value="38.839287926158896" />
+      <entry key="D1" value="43.81560224288752" />
+      <entry key="W1" value="44.82642877475668" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9460576467256123" />
+      <entry key="MS500" value="0.9908471416868971" />
+      <entry key="S2" value="1.354047927087634" />
+      <entry key="S5" value="2.2296559433566774" />
+      <entry key="S10" value="2.9074942715707213" />
+      <entry key="S30" value="3.577502960216317" />
+      <entry key="S60" value="3.971194314787203" />
+      <entry key="M2" value="5.846225694515116" />
+      <entry key="M5" value="11.88568736428473" />
+      <entry key="M10" value="16.96725002445469" />
+      <entry key="M15" value="19.645956647875675" />
+      <entry key="M30" value="23.96337715252798" />
+      <entry key="H1" value="29.033839530346075" />
+      <entry key="H2" value="34.480908490064216" />
+      <entry key="H4" value="38.83925692878852" />
+      <entry key="D1" value="43.81559588759484" />
+      <entry key="W1" value="44.826427831833804" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3O2MW0bhMd5hBj0OgHAPdULX44G" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "git.auto.fetch.suggestion.counter": "1",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyWorkspaceStructureConfigurable"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c519677e-4548-41ba-a0fe-1064e40ef3c2" name="Changes" comment="" />
+      <created>1798337238595</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798337238595</updated>
+      <workItem from="1798337241376" duration="8225000" />
+      <workItem from="1798589639786" duration="676000" />
+    </task>
+    <task id="LOCAL-00001" summary="Añadir comprobación deacceso y llamadas de ejemplo.">
+      <option name="closed" value="true" />
+      <created>1798580895713</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1798580895713</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Simplify login messages to 'SUCCESS' and 'FAILED'">
+      <option name="closed" value="true" />
+      <created>1798587028385</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1798587028385</updated>
+    </task>
+    <task id="LOCAL-00003" summary="cambios usuario login">
+      <option name="closed" value="true" />
+      <created>1798589222537</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1798589222537</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Añadir comprobación deacceso y llamadas de ejemplo." />
+    <MESSAGE value="Se añade git ignore" />
+    <MESSAGE value="Simplify login messages to 'SUCCESS' and 'FAILED'" />
+    <MESSAGE value="cambios usuario login" />
+    <option name="LAST_COMMIT_MESSAGE" value="cambios usuario login" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/numero_1$main.coverage" NAME="main Coverage Results" MODIFIED="1798582134116" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
